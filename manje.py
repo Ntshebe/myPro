@@ -1,2 +1,3 @@
 print("inna ")
 
+print('mtn')
